@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">News<span>Today</span></div>
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+        <nav class="menu">
+            <a href="#Home"><i class="fa-solid fa-home">Home</i></a>
+            <a href="https://www.bbc.com/news/world"><i class="fa-solid fa-earth-europe">World</i></a>
+            <a href="https://www.worldpoliticsreview.com/"><i class="fa-solid fa-landmark">Politics</i></a>
+            <a href="https://techcrunch.com/"><i class="fa-solid fa-microchip"> Technology</i></a>
+            <a href="https://www.skysports.com/"><i class="fa-solid fa-trophy"> Sports</i></a>
+            <a href="#"><i class="fa-solid fa-envelope">Contact</i></a>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <a href="https://www.dawn.com/" class="badge-breaking">
+            <i class="fas fa-newspaper"> Breaking News</i>
+        </a>
+
+        <div class="hero-content">
+            <h1>Global Markets Rally<br>After Positive Economic Data</h1>
+            <p>Markets around the world saw significant gains today as economic data shows signs of improvement.</p>
+        </div>
+    </section>
+
+    <main class="container main-content">
+        <h2>Top News:</h2>
+
+        <div class="story-card">
+            <img src="images/world.jpg" alt="Government">
+            <div class="story-text">
+                <h3>Government Announces New Policy Reforms</h3>
+                <p>Historic Interim Deal: U.S. President Donald Trump and Iranian President Masoud Pezeshkian have
+                    signed a breakthrough 14-point Memorandum of Understanding (MoU) to halt the active conflict that
+                    broke out earlier this year. The interim pact reopens the critical Strait of Hormuz and eases severe
+                    international sanctions.</p>
+                <a href="https://www.britannica.com/event/2026-Iran-war" class="read-more">Read More &rarr;</a>
+            </div>
+        </div>
+
+        <div class="story-card">
+            <img src="images/technology.jpg" alt="Tech">
+            <div class="story-text">
+                <h3>Tech Giants Unveil Latest Innovations</h3>
+                <p>Artificial Intelligence continues to dominate the global technology landscape, driving massive shifts
+                    in
+                    corporate infrastructure, national security policies, and financial markets. The current tech
+                    ecosystem
+                    is defined by a rapid transition from basic AI assistants to autonomous systems, escalating
+                    geopolitical
+                    control over software, and massive investments in next-generation hardware.</p>
+                <a href="https://www.nytimes.com/international/section/technology" class="read-more">Read More
+                    &rarr;</a>
+            </div>
+        </div>
+
+        <div class="story-card">
+            <img src="images/sport.jpg" alt="Sports">
+            <div class="story-text">
+                <h3> Portugal vs. DR Congo match:</h3>
+                <p>Key Highlights: João Cancelo had a spectacular overhead-kick goal ruled out for offside in the second
+                    half,
+                    leaving Cristiano Ronaldo and the rest of the Portuguese squad highly frustrated as they failed to
+                    secure a win.
+                    despite holding 75% of the ball possession.</p>
+                <a href="https://www.aljazeera.com/sports/liveblog/2026/6/17/live-portugal-vs-dr-congo-world-cup-2026"
+                    class="read-more">Read More &rarr;</a>
+            </div>
+        </div>
+
+        <section class="about-section">
+            <h3>About Us</h3>
+            <p>NewsToday is your trusted source for the latest news and updates from around the world. We provide
+                accurate, unbiased and timely news coverage.</p>
+        </section>
+    </main>
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-container">
+            <form action="#" method="POST" class="contact-form">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Mobile Number">
+                    <input type="text" placeholder="Email Subject">
+                </div>
+                <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NewsToday | Muhammad Yaseen Irfan</p>
+    </footer>
+
+    <a href="https://wa.me/111-444-777" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+<script>
+
+function toggleMenu(){
+
+    let menu = document.querySelector(".menu");
+
+    menu.classList.toggle("active");
+
+}
+
+</script>
+
+</body>
+
+</html>
